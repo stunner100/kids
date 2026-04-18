@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbf6ea;
+  --foreground: #0a1830;
+  --card: rgba(255, 255, 255, 0.7);
+  --border: rgba(10, 24, 48, 0.12);
+  --accent: #ff6a3d;
+  --accent2: #22c55e;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #071120;
+    --foreground: #f4f1e8;
+    --card: rgba(7, 17, 32, 0.7);
+    --border: rgba(244, 241, 232, 0.12);
+    --accent: #ff8a63;
+    --accent2: #34d399;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), ui-sans-serif, system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
